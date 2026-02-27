@@ -1,0 +1,502 @@
+[
+  {
+    "question": "To view comment ................",
+    "options": ["Edit menu", "Insert menu", "View menu", "Format menu"],
+    "answer": "View menu"
+  },
+  {
+    "question": "If you have to send a same letter to 100 customers you used",
+    "options": ["Send document", "Dispatch document", "Mail merge", "None of the above"],
+    "answer": "Mail merge"
+  },
+  {
+    "question": "Which is not put in the top of the page?",
+    "options": ["Header", "Footer", "Picture", "Page number"],
+    "answer": "Footer"
+  },
+  {
+    "question": "Which shortcut key is used undoing format",
+    "options": ["Ctrl+Q", "Ctrl+Z", "Ctrl+M", "Ctrl+P"],
+    "answer": "Ctrl+Z"
+  },
+  {
+    "question": "To Set line spacing",
+    "options": ["Format->Paragraph toolbar", "Format->Paragraph->Indent", "Format->Paragraph->Link", "None of the above"],
+    "answer": "None of the above"
+  },
+  {
+    "question": "What is the name of the vertical space between two columns",
+    "options": ["Orientation", "Margin", "Alignment", "Indentation"],
+    "answer": "Margin"
+  },
+  {
+    "question": "Hyperlink is a",
+    "options": ["Graphics", "Underline", "Color text", "all of the above"],
+    "answer": "all of the above"
+  },
+  {
+    "question": "Shortcut key for left indent is",
+    "options": ["Ctrl+M", "Ctrl+I", "Ctrl+T", "Ctrl+L"],
+    "answer": "Ctrl+L"
+  },
+  {
+    "question": "The shortcut key for replace operation is",
+    "options": ["Ctrl+H", "Ctrl+R", "Ctrl+F", "None of the above"],
+    "answer": "Ctrl+H"
+  },
+  {
+    "question": "Which key is used to retrieve back delete text?",
+    "options": ["Ctrl+Z", "Ctrl+Y", "Ctrl+S", "Ctrl+U"],
+    "answer": "Ctrl+Z"
+  },
+  {
+    "question": "In MS WORD, Drop down shows maximum font size",
+    "options": ["48", "72", "100", "1638"],
+    "answer": "72"
+  },
+  {
+    "question": "View menu does not show",
+    "options": ["Outline", "Normal", "Page layout", "Object"],
+    "answer": "Object"
+  },
+  {
+    "question": "To send file to recipient",
+    "options": ["File", "Edit", "View", "Insert"],
+    "answer": "File"
+  },
+  {
+    "question": "Word Processor is creating document",
+    "options": ["Text", "Number", "Graphics", "All of the above"],
+    "answer": "Text"
+  },
+  {
+    "question": "To start printing document",
+    "options": ["Ctrl+P and Press Enter", "Ctrl+P and Press Esc", "File->View->Print", "None of the above"],
+    "answer": "Ctrl+P and Press Enter"
+  },
+  {
+    "question": "To set the text inside the fixed margin",
+    "options": ["Text wrapping", "Text alignment", "Text formatting", "None of the above"],
+    "answer": "Text wrapping"
+  },
+  {
+    "question": "Macro Recording in",
+    "options": ["Visual Basic", "Visual C++", "C++ Language", "Basic Programming"],
+    "answer": "Visual Basic"
+  },
+  {
+    "question": "Different Page number at different section",
+    "options": ["Insert ->Page number dialog box", "Insert->Page number format dialog box", "Insert->Page number", "None of the above"],
+    "answer": "Insert->Page number format dialog box"
+  },
+  {
+    "question": "Word processor is",
+    "options": ["Text editor", "Language", "Spread sheet", "Note pad"],
+    "answer": "Text editor"
+  },
+  {
+    "question": "Which view will you allow to see exact content?",
+    "options": ["Outline View", "Print Layout View", "Normal View", "Web Layout View"],
+    "answer": "Print Layout View"
+  },
+  {
+    "question": "Outline is",
+    "options": ["Let you show/hide details", "Border of page", "Correcting document", "Sorting page"],
+    "answer": "Let you show/hide details"
+  },
+  {
+    "question": "Keyboard shortcut key for superscript as, X², which is correct?",
+    "options": ["Ctrl+=", "Ctrl + +", "Ctrl + Shift + +", "Ctrl+ Alt + ="],
+    "answer": "Ctrl + Shift + +"
+  },
+  {
+    "question": "Which is the function of macro",
+    "options": ["Speed up editing and formatting", "Automate complex task easily", "Complete different commands at once", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "Redoing formatting",
+    "options": ["Ctrl + W", "Ctrl + Z", "Ctrl + Y", "Ctrl + Q"],
+    "answer": "Ctrl + Y"
+  },
+  {
+    "question": "In MSWord, Header and footer will display by default",
+    "options": ["On first page", "Every page", "Even page", "None of the above"],
+    "answer": "Every page"
+  },
+  {
+    "question": "The collection of character and formatting is",
+    "options": ["Style", "Template", "Bibliography", "Formatting"],
+    "answer": "Style"
+  },
+  {
+    "question": "In MSWord, if you check the spelling form where word check the error",
+    "options": ["From top of the document", "From the insertion point", "Bottom of the document", "None of the above"],
+    "answer": "From the insertion point"
+  },
+  {
+    "question": "The gutter position can be applied for",
+    "options": ["Left", "Bottom", "Top", "a and c"],
+    "answer": "a and c"
+  },
+  {
+    "question": "Hyperlink can be",
+    "options": ["Text", "Drawing object", "Picture", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "Notepad is used for ................",
+    "options": ["Data processing", "Word processor", "Graphics", "Text editor"],
+    "answer": "Text editor"
+  },
+  {
+    "question": "To make bold face ...........",
+    "options": ["Ctrl+B", "Ctrl+C", "Ctrl+D", "Ctrl+U"],
+    "answer": "Ctrl+B"
+  },
+  {
+    "question": "To use underline you must press",
+    "options": ["Ctrl+B", "Ctrl+C", "Ctrl+Z", "Ctrl+U"],
+    "answer": "Ctrl+U"
+  },
+  {
+    "question": "To create your picture, which tool bar you have to use",
+    "options": ["Auto shape", "Drawing", "Picture", "Formatting"],
+    "answer": "Drawing"
+  },
+  {
+    "question": "To create a table MSWord",
+    "options": ["Tools->table", "Tools->Insert table", "Table->Insert table", "None of the above"],
+    "answer": "Table->Insert table"
+  },
+  {
+    "question": "Which file format is supported to all programs?",
+    "options": [".DOC", ".MDB", ".RTF", "all"],
+    "answer": ".RTF"
+  },
+  {
+    "question": "Which format is this RAM in MSWord?",
+    "options": ["Mistake", "Strikethrough", "Middle line", "Underline"],
+    "answer": "Strikethrough"
+  },
+  {
+    "question": "To select entire document, you must press ................",
+    "options": ["Ctrl + A", "Ctrl + Alt + A", "Ctrl + Shift + A", "None"],
+    "answer": "Ctrl + A"
+  },
+  {
+    "question": "Which is not in Word Art text editor?",
+    "options": ["Bold", "Italic", "Font", "Underline"],
+    "answer": "Underline"
+  },
+  {
+    "question": "The shortcut key for repeating task is............",
+    "options": ["Ctrl + Z", "Ctrl + Y", "Ctrl + B", "None"],
+    "answer": "Ctrl + Y"
+  },
+  {
+    "question": "To select entire document...........",
+    "options": ["Double click on left margin", "Double click on right margin", "Triple Click on left margin", "Click on Right margin"],
+    "answer": "Triple Click on left margin"
+  },
+  {
+    "question": "How do you set margin?",
+    "options": ["Page setup->Margin", "Page->Margin", "Page setup->Size", "Page setup->Layout"],
+    "answer": "Page setup->Margin"
+  },
+  {
+    "question": "The function of format painter is",
+    "options": ["Auto formatting document", "Apply format", "Alignment of text", "None of the above"],
+    "answer": "Apply format"
+  },
+  {
+    "question": "Default page orientation of MSWord is",
+    "options": ["Landscape", "Portrait", "Wide", "All"],
+    "answer": "Portrait"
+  },
+  {
+    "question": "Page number is located in..............",
+    "options": ["Left", "Center", "Right", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "The header and footer set by.......menu",
+    "options": ["Insert Menu", "Edit Menu", "View Menu", "Tools Menu"],
+    "answer": "View Menu"
+  },
+  {
+    "question": "Which is not in Print dialog box",
+    "options": ["Orientation", "collate", "Current page", "Print what"],
+    "answer": "Orientation"
+  },
+  {
+    "question": "The Mail merged is used for mailing propose because it generates",
+    "options": ["Personal mails", "Mass mails", "Customize mail", "None"],
+    "answer": "Mass mails"
+  },
+  {
+    "question": "The shortcut for speller is ...........",
+    "options": ["F7", "Shift + F7", "Alt + F11", "F8"],
+    "answer": "F7"
+  },
+  {
+    "question": "Which is not located in tool bar?",
+    "options": ["Text Wrap", "New", "Bold", "Word Art"],
+    "answer": "Text Wrap"
+  },
+  {
+    "question": "Which shortcut key is used to underline word only?",
+    "options": ["Ctrl + W", "Ctrl + Shift + W", "Ctrl + D", "None"],
+    "answer": "Ctrl + Shift + W"
+  },
+  {
+    "question": "To decrease the space of character.........",
+    "options": ["Kerning", "Expanding", "Condensing", "All of the above"],
+    "answer": "Condensing"
+  },
+  {
+    "question": "One point is ............?",
+    "options": ["1/72\"", "72\"", "1/6\"", "None"],
+    "answer": "1/72\""
+  },
+  {
+    "question": "The template is a .........",
+    "options": ["Determine the basic structure for document contains document setting", "Document created on VBA", "Document format", "All of the above"],
+    "answer": "Determine the basic structure for document contains document setting"
+  },
+  {
+    "question": "The mail merge combines the ...............",
+    "options": ["Main document and data source", "Letter and envelope", "Data field and data source", "None"],
+    "answer": "Main document and data source"
+  },
+  {
+    "question": "The selection bar is",
+    "options": ["Located below the status bar in the word window", "Below the title bar", "To the far left of your document", "Used to open other office application"],
+    "answer": "To the far left of your document"
+  },
+  {
+    "question": "Which of the following is not an option for changing the case of the text",
+    "options": ["Lower case", "Sentence case", "Toggle case", "Indent case"],
+    "answer": "Indent case"
+  },
+  {
+    "question": "Which of the following is not a paragraph formatting?",
+    "options": ["Bold face", "Alignment", "Indenting", "Line spacing"],
+    "answer": "Bold face"
+  },
+  {
+    "question": "The shortcut key Ctrl + Z is used for",
+    "options": ["Save the file with changes", "Redo", "Undo", "Close word"],
+    "answer": "Undo"
+  },
+  {
+    "question": "In MSWord, you can display margin in text on the horizontal ruler or vertical ruler with the mouse and",
+    "options": ["The space bar", "The Alt Key", "The delete Key", "The font size button"],
+    "answer": "The Alt Key"
+  },
+  {
+    "question": "Which of the following is not a part of the merge process",
+    "options": ["Main document", "data field", "Merge field", "data source"],
+    "answer": "data field"
+  },
+  {
+    "question": "To make the readability of the text",
+    "options": ["Auto formatting", "Bullet and numbering", "Auto text", "Template"],
+    "answer": "Bullet and numbering"
+  },
+  {
+    "question": "Mail merge cannot done...............",
+    "options": ["Mailing labels", "Email Message", "Letter", "Template"],
+    "answer": "Template"
+  },
+  {
+    "question": "Border and shading lies in which of the following menu",
+    "options": ["Format", "Tools", "Table", "Window"],
+    "answer": "Format"
+  },
+  {
+    "question": "The shortcut key to make center align is",
+    "options": ["Ctrl + C", "Ctrl + E", "Ctrl + L", "None"],
+    "answer": "Ctrl + E"
+  },
+  {
+    "question": "Which of the following features of MSWord?",
+    "options": ["Spelling", "Auto format", "Auto correct", "All"],
+    "answer": "All"
+  },
+  {
+    "question": "Which is the default font in MS Word 2003?",
+    "options": ["Arial", "Time New Roman", "Courier", "None"],
+    "answer": "Time New Roman"
+  },
+  {
+    "question": "Which is the template extension in MS WORD 2003 and oldest version?",
+    "options": [".dot", ".exe", ".com", ".sys"],
+    "answer": ".dot"
+  },
+  {
+    "question": "Motion path is ...........",
+    "options": ["Animation effect", "scheme", "Design", "all"],
+    "answer": "Animation effect"
+  },
+  {
+    "question": "The shortcut key to close the window is",
+    "options": ["Ctrl + F4", "Alt + F4", "Shift F4", "Alt + Tab"],
+    "answer": "Alt + F4"
+  },
+  {
+    "question": "Which color display the print preview",
+    "options": ["White", "Red", "Gray", "green"],
+    "answer": "White"
+  },
+  {
+    "question": "Shortcut for add new record is",
+    "options": ["Ctrl + +", "Alt + +", "Shift + +", "None"],
+    "answer": "Ctrl + +"
+  },
+  {
+    "question": "Print command button prints the file",
+    "options": ["Entire document", "Single page", "Select range", "Current page"],
+    "answer": "Entire document"
+  },
+  {
+    "question": "Which of the following is the valid orientation?",
+    "options": ["Landscape", "Proper", "A4", "All"],
+    "answer": "Landscape"
+  },
+  {
+    "question": "Range of heading level in word is",
+    "options": ["0-90", "0-10", "0-6", "1-9"],
+    "answer": "1-9"
+  },
+  {
+    "question": "The acronyms of RTF",
+    "options": ["Rich Text Format", "Red Text form", "Reach Text format", "None"],
+    "answer": "Rich Text Format"
+  },
+  {
+    "question": "The default background color in page layout",
+    "options": ["White", "Gray", "Transparent", "Green"],
+    "answer": "White"
+  },
+  {
+    "question": "The shortcut key for thesaurus is",
+    "options": ["F7", "Shift + F7", "Alt + F7", "None"],
+    "answer": "Shift + F7"
+  },
+  {
+    "question": "Which of the following is the word processor?",
+    "options": ["MSWord", "WordStar", "WordPerfect", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "To create different type of page in specific formatting within a same document by using.......",
+    "options": ["Page Break", "Text wrapping break", "Section Break", "All"],
+    "answer": "Section Break"
+  },
+  {
+    "question": "To move the insertion cursor left end of the line, you must press",
+    "options": ["Home", "Left Arrow", "End", "Ctrl+Left Arrow"],
+    "answer": "Home"
+  },
+  {
+    "question": "How do you insert the picture into your document?",
+    "options": ["Insert->Clip Art", "Insert->Picture", "Insert->Drawing", "Insert->Word Art"],
+    "answer": "Insert->Picture"
+  },
+  {
+    "question": "To search specific text in a document, you can used to press",
+    "options": ["Ctrl+G", "Ctrl+F", "Alt+F", "Shift+F"],
+    "answer": "Ctrl+F"
+  },
+  {
+    "question": "When selecting something on screen it is",
+    "options": ["Highlight", "Underline", "Shadowing", "All"],
+    "answer": "Highlight"
+  },
+  {
+    "question": "Which is not a character formatting",
+    "options": ["Font style", "Color", "Font size", "Indent"],
+    "answer": "Indent"
+  },
+  {
+    "question": "What process should be used to recall document save previously?",
+    "options": ["Copy", "Save", "Open", "Enter"],
+    "answer": "Open"
+  },
+  {
+    "question": "Which of the following bar is not’s available in MSWord?",
+    "options": ["Toolbar", "Formula bar", "Status bar", "Menu bar"],
+    "answer": "Formula bar"
+  },
+  {
+    "question": "In MSWord, Every command is available in",
+    "options": ["Letter", "Icon", "Printer", "Menu"],
+    "answer": "Menu"
+  },
+  {
+    "question": "Which view in MSWord can't display graphics?",
+    "options": ["Normal view", "Page layout view", "Print Preview", "None of the above"],
+    "answer": "Normal view"
+  },
+  {
+    "question": "Which of the following bar is not available in MS WORD 2003?",
+    "options": ["Formula bar", "Standard toolbar", "Status bar", "Menu bar"],
+    "answer": "Formula bar"
+  },
+  {
+    "question": "Copy only value from the text",
+    "options": ["Past Special", "Shift + 1", "Copy value", "None of the above"],
+    "answer": "Past Special"
+  },
+  {
+    "question": "Which is not character style",
+    "options": ["Indent", "Style and font type", "Fonts", "All of the above"],
+    "answer": "Indent"
+  },
+  {
+    "question": "Macro is",
+    "options": ["Record frequently repeat action", "Playing object", "Backup utility", "None"],
+    "answer": "Record frequently repeat action"
+  },
+  {
+    "question": "Which of the software is used for email",
+    "options": ["Word", "Outlook", "Excel", "PageMaker"],
+    "answer": "Outlook"
+  },
+  {
+    "question": "Auto correct is",
+    "options": ["Check spell", "Find synonyms", "Type automatically", "Correct automatically"],
+    "answer": "Correct automatically"
+  },
+  {
+    "question": "Bookmark is used",
+    "options": ["Mark text or location in the document", "Mark text and document", "Mark text and page of document", "All of the above"],
+    "answer": "Mark text or location in the document"
+  },
+  {
+    "question": "Which of the following items is not printed with document unless you specify?",
+    "options": ["Footnote", "Header and footer", "End note", "Comment"],
+    "answer": "Comment"
+  },
+  {
+    "question": "Managing attached data source file with text of message of main document window is simply called",
+    "options": ["Data merging", "Document merging", "File merging", "Mail merging"],
+    "answer": "Mail merging"
+  },
+  {
+    "question": "Distance between left margin and paragraph text is simply called",
+    "options": ["Tab", "Gutter", "Indent", "None"],
+    "answer": "Indent"
+  },
+  {
+    "question": "Macro is used to record",
+    "options": ["Sequential key strokes", "Document information", "Summary information", "None"],
+    "answer": "Sequential key strokes"
+  },
+  {
+    "question": "We can select single column by pressing",
+    "options": ["Ctrl+Space bar", "Shift + Spacebar", "Alt + Space bar", "F4"],
+    "answer": "Ctrl+Space bar"
+  }
+]

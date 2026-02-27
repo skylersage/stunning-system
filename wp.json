@@ -1,0 +1,502 @@
+[
+  {
+    "question": "Which menu do you press to force a page break?",
+    "options": ["CTRL+ALT", "CTRL+ break", "CTRL+ Enter", "none of the above"],
+    "answer": "CTRL+ Enter"
+  },
+  {
+    "question": "Which menu do you choose to create footer? (in MS Office 2003)",
+    "options": ["Format, header and footer", "View, footer", "Insert, header and footer", "View, header and footer"],
+    "answer": "View, header and footer"
+  },
+  {
+    "question": "Which menu do you choose to create header? (in MS Office 2003)",
+    "options": ["Format, header and footer", "View, header", "Insert, header and footer", "View, header and footer"],
+    "answer": "View, header and footer"
+  },
+  {
+    "question": "Which menu do you choose to shade words and paragraph?",
+    "options": ["Format, borders and shading", "Insert, borders and shading", "View, shading", "None of the above"],
+    "answer": "Format, borders and shading"
+  },
+  {
+    "question": "To view headers and footers, you must switch to",
+    "options": ["Normal view", "Print layout view", "Print preview mode", "Both B and C"],
+    "answer": "Both B and C"
+  },
+  {
+    "question": "Which of the following can you change using the page setup dialog box?",
+    "options": ["Margins", "Page orientation", "Vertical alignment", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "By default, your document prints with:",
+    "options": ["1 inch top and bottom margins", "A portrait orientation", "1.25 inches left and right margins", "all of the above"],
+    "answer": "all of the above"
+  },
+  {
+    "question": "switching between portrait and landscape modes involves the:",
+    "options": ["Header and footer toolbar", "Page Layout -> Orientation", "Page setup dialog box", "Both b & c"],
+    "answer": "Page setup dialog box"
+  },
+  {
+    "question": "What happens when you insert an AutoShape by simply clicking in the document?",
+    "options": ["Is selected", "It appears near the insertion point", "It is inserted in its default size", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "What must be used to control the layering of objects?",
+    "options": ["Formatting toolbar", "Picture toolbar", "Drawing toolbar", "Image toolbar"],
+    "answer": "Drawing toolbar"
+  },
+  {
+    "question": "What is the shortcut key to \"Center Align\" the selected text?",
+    "options": ["Ctrl + C", "Ctrl + E", "Ctrl + F", "None of above"],
+    "answer": "Ctrl + E"
+  },
+  {
+    "question": "What is the shortcut key to \"Undo\" the last action in a document?",
+    "options": ["Ctrl + X", "Ctrl + Y", "Ctrl + Z", "None of above"],
+    "answer": "Ctrl + Z"
+  },
+  {
+    "question": "What is the shortcut key to \"Insert Hyperlink\" in a document?",
+    "options": ["Ctrl + H", "Ctrl + L", "Ctrl + K", "None of above"],
+    "answer": "Ctrl + K"
+  },
+  {
+    "question": "What is the shortcut key for \"Find and Replace\" dialog box?",
+    "options": ["Ctrl + F", "Ctrl + R", "Ctrl + H", "both a and c"],
+    "answer": "Ctrl + H"
+  },
+  {
+    "question": "What is the shortcut key for Spelling Check in document?",
+    "options": ["F7", "Shift + F7", "Ctrl + F7", "Alt + F7"],
+    "answer": "F7"
+  },
+  {
+    "question": "What is the shortcut key to Update Formula in a table?",
+    "options": ["F9", "Alt + F9", "Ctrl + F9", "Shift + F9"],
+    "answer": "F9"
+  },
+  {
+    "question": "What is the shortcut key to Close Active Document in Microsoft Word?",
+    "options": ["Ctrl + F4", "Shift + F4", "Ctrl + Shift + F4", "None of above"],
+    "answer": "Ctrl + F4"
+  },
+  {
+    "question": "What is the shortcut key for 'Font' dialog box?",
+    "options": ["Ctrl + F", "Ctrl + D", "Ctrl + G", "None of the above"],
+    "answer": "Ctrl + D"
+  },
+  {
+    "question": "What is the shortcut key for \"Superscript\" the selected text?",
+    "options": ["Ctrl + =", "Ctrl + -", "Ctrl + Shift + =", "Ctrl + Shift + -"],
+    "answer": "Ctrl + Shift + ="
+  },
+  {
+    "question": "What is the shortcut key for \"Subscript\" the selected text?",
+    "options": ["Ctrl + =", "Ctrl + -", "Ctrl + Shift + =", "Ctrl + Shift + -"],
+    "answer": "Ctrl + ="
+  },
+  {
+    "question": "Which simplifies the process of formatting text if the same formatting is required in more than one location?",
+    "options": ["Auto Text", "Format Painter", "Font dialog box", "None of the above"],
+    "answer": "Format Painter"
+  },
+  {
+    "question": "Which of the following is best for quick copy operation?",
+    "options": ["Copy and Paste", "Windows Clipboard", "Drag and Drop", "Auto Text"],
+    "answer": "Drag and Drop"
+  },
+  {
+    "question": "Which of the following operations moves text from clipboard?",
+    "options": ["Copy", "Paste", "Drag and Drop", "Cut"],
+    "answer": "Paste"
+  },
+  {
+    "question": "Which of the following provides a list of synonyms?",
+    "options": ["Find command", "Replace Command", "Thesaurus", "Spelling and Grammar"],
+    "answer": "Thesaurus"
+  },
+  {
+    "question": "Which of the following helps to reduce spelling error in the document?",
+    "options": ["Auto Format", "Auto Correct", "Smart Tags", "Auto Text"],
+    "answer": "Auto Correct"
+  },
+  {
+    "question": "Auto text and Auto correct are _______ tools.",
+    "options": ["Styling", "Editing", "Designing", "None of the above"],
+    "answer": "Editing"
+  },
+  {
+    "question": "Which of the following enables you to make multiple changes in a document at once?",
+    "options": ["find command", "Replace command", "Drag and Drop", "copy command"],
+    "answer": "Replace command"
+  },
+  {
+    "question": "Which of the following commands should you always use before submitting a document to others?",
+    "options": ["Find command", "Replace command", "Spelling and Grammar", "Thesaurus"],
+    "answer": "Spelling and Grammar"
+  },
+  {
+    "question": "Which of the following enables you to paste data multiple times?",
+    "options": ["Windows clipboard", "Office clipboard", "Both A and B", "None of the above"],
+    "answer": "Both A and B"
+  },
+  {
+    "question": "Which of the following do you use to change margins?",
+    "options": ["Formatting toolbar", "Page setup dialog box", "Standard toolbar", "Paragraph dialog box"],
+    "answer": "Page setup dialog box"
+  },
+  {
+    "question": "When sharing data in Office, the ......... document is the document in which the data was first entered.",
+    "options": ["Source", "destination", "Original", "primary"],
+    "answer": "Source"
+  },
+  {
+    "question": "Which command is used to establish a link between a source document and a destination document?",
+    "options": ["Tools, Link, Documents", "Tools, Link", "Edit, Link", "Edit, Paste Special"],
+    "answer": "Edit, Paste Special"
+  },
+  {
+    "question": "Which option enables automatic updates in destination documents?",
+    "options": ["Embedding", "Objects", "Links", "Relationships"],
+    "answer": "Links"
+  },
+  {
+    "question": "Which is an Office feature that makes it easy to edit embedded objects?",
+    "options": ["Pasting", "Visual editing", "Tools, update, links", "Edit, links"],
+    "answer": "Visual editing"
+  },
+  {
+    "question": "Which is true when you insert an excel worksheet into a word document?",
+    "options": ["Word is the destination document", "Excel is the destination document", "The worksheet is the destination document", "The document is the source document"],
+    "answer": "Word is the destination document"
+  },
+  {
+    "question": "What would you do when you want to update the data in an embedded worksheet range?",
+    "options": ["Double click the worksheet range object", "Right click worksheet range object & choose format object", "Edit the data in the destination document", "Edit the data in the source document."],
+    "answer": "Double click the worksheet range object"
+  },
+  {
+    "question": "Which can be used for quick access to commonly used commands and tools?",
+    "options": ["Status bar", "Tool bar", "Menu bar", "Title bar"],
+    "answer": "Tool bar"
+  },
+  {
+    "question": "With which view can you see how text and graphics will appear on the printed page?",
+    "options": ["Normal", "Print Layout", "Outline", "Web Layout"],
+    "answer": "Print Layout"
+  },
+  {
+    "question": "When typing in a word field manually, what must you press to insert the code's braces?",
+    "options": ["Ctrl + F6", "Ctrl + F9", "Alt + F11", "Shift + F12"],
+    "answer": "Ctrl + F9"
+  },
+  {
+    "question": "A word field may consist of an optional field instruction called a (n)",
+    "options": ["Subdocument", "symbol", "signal", "switch"],
+    "answer": "switch"
+  },
+  {
+    "question": "Footnotes, endnotes, and indexes are all inserted as ...............",
+    "options": ["Bookmarks", "Cross-references", "Hyperlinks", "Word fields"],
+    "answer": "Word fields"
+  },
+  {
+    "question": "Before creating a master document, you must switch to.........",
+    "options": ["Normal View", "Outline View", "Web Layout View", "Print Layout View"],
+    "answer": "Outline View"
+  },
+  {
+    "question": "Before moving a subdocument to another location within a master document, you must switch to ...............",
+    "options": ["Normal View", "Outline View", "Web Layout View", "Print Layout View"],
+    "answer": "Outline View"
+  },
+  {
+    "question": "Which of the following can be used to navigate documents?",
+    "options": ["Frames", "Hyperlinks", "Web toolbar", "All of the above"],
+    "answer": "Hyperlinks"
+  },
+  {
+    "question": "Which of the following can be used to divide a web page into areas?",
+    "options": ["Frames", "Theme", "Table of contents", "None of the above"],
+    "answer": "Frames"
+  },
+  {
+    "question": "By default, Word automatically formats each heading in a table of contents as...........",
+    "options": ["Bookmarks", "Cross-references", "Hyperlinks", "Word-fields"],
+    "answer": "Cross-references"
+  },
+  {
+    "question": "The ability to combine name and addresses with a standard document is called ..........",
+    "options": ["Document formatting", "Database management", "Mail merge", "Form letters"],
+    "answer": "Mail merge"
+  },
+  {
+    "question": "Which feature is used for monitoring all document changes?",
+    "options": ["Edit Document", "Monitor Change", "Track Change", "Track all"],
+    "answer": "Track Change"
+  },
+  {
+    "question": "Which enables us to send the same letter to different persons?",
+    "options": ["Macros", "Template", "Mail merge", "None"],
+    "answer": "Mail merge"
+  },
+  {
+    "question": "Which key deletes the character to the left of the cursor?",
+    "options": ["End", "Backspace", "Home", "Delete"],
+    "answer": "Backspace"
+  },
+  {
+    "question": "Which key deletes the character to the right of the cursor?",
+    "options": ["End", "Backspace", "Home", "Delete"],
+    "answer": "Delete"
+  },
+  {
+    "question": "Which would you choose to save a document with a new name?",
+    "options": ["Press Ctrl +S", "Click File, Save", "Click Tools, Options, Save", "Click File, Save As"],
+    "answer": "Click File, Save As"
+  },
+  {
+    "question": "Which would you choose to move selected text from one place to another?",
+    "options": ["Move and Paste", "Copy and Paste", "Cut and Paste", "Delete and Paste"],
+    "answer": "Cut and Paste"
+  },
+  {
+    "question": "How do you magnify your document?",
+    "options": ["View, Zoom", "Format, Font", "Tools, Options", "Tools, Customize"],
+    "answer": "View, Zoom"
+  },
+  {
+    "question": "Which enables you to move directly to specific location in a document?",
+    "options": ["Subdocuments", "Bookmarks", "Cross-references", "Outlines"],
+    "answer": "Bookmarks"
+  },
+  {
+    "question": "What are inserted as cross-reference in Word?",
+    "options": ["Placeholders", "Bookmarks", "Objects", "Word fields"],
+    "answer": "Word fields"
+  },
+  {
+    "question": "Which keystroke is used for updating a field?",
+    "options": ["F6", "F9", "F11", "F12"],
+    "answer": "F9"
+  },
+  {
+    "question": "A master document contains ........., each of which contains a pointer to a file on disk?",
+    "options": ["Placeholders", "Subdocuments", "Bookmarks", "References"],
+    "answer": "Subdocuments"
+  },
+  {
+    "question": "Single spacing in MSWORD document causes ____ point line spacing?",
+    "options": ["10", "12", "14", "16"],
+    "answer": "12"
+  },
+  {
+    "question": "Which would you choose to display the statistics about a document?",
+    "options": ["Tools, word count", "Insert, statistics", "Tools, spelling and grammar", "Tools, statistics"],
+    "answer": "Tools, word count"
+  },
+  {
+    "question": "Which feature do you use to create a newspaper like document?",
+    "options": ["Bullets & numbering", "Tables", "Columns", "Tab stops"],
+    "answer": "Columns"
+  },
+  {
+    "question": "Which would you choose to list Synonyms & Antonyms of a selected word?",
+    "options": ["Tools, Spelling & Grammar", "Tools, Language", "Tools, Options", "Insert, Cross-reference"],
+    "answer": "Tools, Language"
+  },
+  {
+    "question": "Which language does MSWord use to create Macros?",
+    "options": ["Visual C++", "Visual Basic", "FoxPro", "Access"],
+    "answer": "Visual Basic"
+  },
+  {
+    "question": "What do you call 'a collection of character and paragraph formatting commands'?",
+    "options": ["The defaults", "a template", "A style", "a boilerplate"],
+    "answer": "A style"
+  },
+  {
+    "question": "In MS Word, Ctrl+S is for .....",
+    "options": ["Scenarios", "Size", "Save", "Spelling Check"],
+    "answer": "Save"
+  },
+  {
+    "question": "Which key is used to increase left indent?",
+    "options": ["Ctrl+I", "Ctrl+M", "Alt+I", "F10"],
+    "answer": "Ctrl+M"
+  },
+  {
+    "question": "Which key is used to select all the text in the document?",
+    "options": ["Ctrl+T", "Ctrl+A", "Ctrl+F", "Ctrl+N"],
+    "answer": "Ctrl+A"
+  },
+  {
+    "question": "To undo the last work, press .....",
+    "options": ["Ctrl+U", "Ctrl+Y", "Ctrl+Z", "Ctrl+W"],
+    "answer": "Ctrl+Z"
+  },
+  {
+    "question": "Which of the following option in File pull-down menu is used to close a file in MSWord?",
+    "options": ["New", "Quit", "Close", "Exit"],
+    "answer": "Close"
+  },
+  {
+    "question": "Which bar is usually located below that Title Bar that provides categorized options?",
+    "options": ["Menu bar", "Status Bar", "Tool bar", "Scroll bar"],
+    "answer": "Menu bar"
+  },
+  {
+    "question": "Which of these toolbars allows changing of Fonts and their sizes?",
+    "options": ["Standard", "Formatting", "Print Preview", "None of these"],
+    "answer": "Formatting"
+  },
+  {
+    "question": "Which key should be pressed to start a new paragraph in MSWord?",
+    "options": ["Down Cursor Key", "Enter Key", "Shift + Enter", "Ctrl + Enter"],
+    "answer": "Enter Key"
+  },
+  {
+    "question": "Which menu in MSWord can be used to change character size and typeface?",
+    "options": ["View", "Tools", "Format", "Data"],
+    "answer": "Format"
+  },
+  {
+    "question": "By default, on which page the header or the footer is printed?",
+    "options": ["On first page", "On alternate page", "On every page", "None of the above"],
+    "answer": "On every page"
+  },
+  {
+    "question": "In MSWord, for what does ruler help?",
+    "options": ["To set tabs", "To set indents", "To change page margins", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "Using Find command in Word, we can search?",
+    "options": ["Characters", "Formats", "Symbols", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "MSWord automatically moves the text to the next line when it reaches the right edge of the screen and is called?",
+    "options": ["Carriage Return", "Enter", "Word Wrap", "None of the above"],
+    "answer": "Word Wrap"
+  },
+  {
+    "question": "Selecting text means, selecting?",
+    "options": ["A word", "An entire sentence", "Whole document", "Any of the above"],
+    "answer": "Any of the above"
+  },
+  {
+    "question": "Which will be title in words to save summary (status)?",
+    "options": ["Summary Info.", "Summary information", "Summary", "Sum Information."],
+    "answer": "Summary Info."
+  },
+  {
+    "question": "Which of the Drop down list?",
+    "options": ["List", "Combo box", "Text box", "none"],
+    "answer": "Combo box"
+  },
+  {
+    "question": "Number increment is done by",
+    "options": ["Auto number", "Auto increment", "Auto cad", "Auto increase"],
+    "answer": "Auto increment"
+  },
+  {
+    "question": "After copying how many times can you paste the content?",
+    "options": ["1", "2", "3", "many"],
+    "answer": "many"
+  },
+  {
+    "question": "OLE Menus",
+    "options": ["Open Linking and embedding", "Object linking and embedding", "Objective linking and embedding", "Open link and end."],
+    "answer": "Object linking and embedding"
+  },
+  {
+    "question": "Outline view is used to",
+    "options": ["Show chapter wise heading", "Show heading", "Show content", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "What should you used to create Newspaper style?",
+    "options": ["Column", "Bullet and Numbering", "Tab", "None"],
+    "answer": "Column"
+  },
+  {
+    "question": "Synonym can be reviewed with",
+    "options": ["Spelling and grammar", "Thesaurus", "Both", "Synonym viewer"],
+    "answer": "Thesaurus"
+  },
+  {
+    "question": "What give when word is opened?",
+    "options": ["Default setting", "Formatting setting", "Paragraph setting", "Standard setting"],
+    "answer": "Default setting"
+  },
+  {
+    "question": "Which one displays antonyms and synonyms?",
+    "options": ["Tools->Language->Thesaurus", "Tools->Language->Dictionary", "Tools->Language->synonyms", "None of the above"],
+    "answer": "Tools->Language->Thesaurus"
+  },
+  {
+    "question": "Indentation is a ...........",
+    "options": ["Left Margin", "Right margin", "Left space of paragraph", "Top"],
+    "answer": "Left space of paragraph"
+  },
+  {
+    "question": "What is the combination of characters paragraph formatting?",
+    "options": ["Style", "Theme", "Auto format", "Paragraph"],
+    "answer": "Style"
+  },
+  {
+    "question": "Which option provides user to create separate document format or lay outs?",
+    "options": ["Create section break", "Create page break", "Create column break", "Text wrapping"],
+    "answer": "Create section break"
+  },
+  {
+    "question": "How do you create news paper column?",
+    "options": ["Format->Column", "Insert->Column", "Edit->Column", "Tools->Column"],
+    "answer": "Format->Column"
+  },
+  {
+    "question": "Which shortcut key is used to column break?",
+    "options": ["Ctrl+Enter", "Enter", "Ctrl+Shift+Enter", "Alt+Enter"],
+    "answer": "Ctrl+Shift+Enter"
+  },
+  {
+    "question": "How many ways to save the document?",
+    "options": ["2", "3", "4", "1"],
+    "answer": "3"
+  },
+  {
+    "question": "To save the document in different location you used",
+    "options": ["Save", "Save As", "Save As Web page", "All"],
+    "answer": "Save As"
+  },
+  {
+    "question": "How many steps are there to create a form letter?",
+    "options": ["4", "3", "2", "1"],
+    "answer": "4"
+  },
+  {
+    "question": "We create new document from",
+    "options": ["File->New Tab", "File->New", "Format->New Option", "None of the above"],
+    "answer": "File->New"
+  },
+  {
+    "question": "where is located footnote",
+    "options": ["Top of the page", "Bottom of the page", "Both", "None"],
+    "answer": "Bottom of the page"
+  },
+  {
+    "question": "Word processing is .........",
+    "options": ["32 bit", "16 bit", "64 bit", "8 bit"],
+    "answer": "32 bit"
+  },
+  {
+    "question": "In which menu we can add footnote",
+    "options": ["Insert menu", "View menu", "Format menu", "Edit menu"],
+    "answer": "Insert menu"
+  }
+]

@@ -1,0 +1,502 @@
+[
+  {
+    "question": "What is file extension of MSWord?",
+    "options": ["Dot", "Doc", "Dom", "Txt"],
+    "answer": "Doc"
+  },
+  {
+    "question": "In H₂O, the figure 2 appeared lowered. Which effect has been applied?",
+    "options": ["Superscript", "Lowered", "Subscript", "Laid Down"],
+    "answer": "Subscript"
+  },
+  {
+    "question": "Why are headers and footers used in document?",
+    "options": ["To enhance the overall appearance of the document", "To mark the starting and ending of a page", "To make large document more readable", "To allow page header and footers to appear on document when it is print it."],
+    "answer": "To allow page header and footers to appear on document when it is print it."
+  },
+  {
+    "question": "Which of the following shortcut key is used to check spelling?",
+    "options": ["F1", "F2", "F7", "F9"],
+    "answer": "F7"
+  },
+  {
+    "question": "What is the thesaurus used for",
+    "options": ["Spelling options", "Grammar option", "Synonyms and antonyms", "Opposite word"],
+    "answer": "Synonyms and antonyms"
+  },
+  {
+    "question": "How can you insert the sound file in your word document?",
+    "options": ["From insert -> Object menu option", "From insert -> Sound menu option", "From insert -> File menu option", "By right clicking the document and choosing 'Add' sound"],
+    "answer": "From insert -> Object menu option"
+  },
+  {
+    "question": "A bookmark is an item or location in document that you identify and name for future reference. Which of the following task is accomplished by using bookmarks?",
+    "options": ["To quickly jump to a specific location in the document", "To add hyper links in a web page", "To add anchors in a web page", "To mark the ending of a page of document."],
+    "answer": "To quickly jump to a specific location in the document"
+  },
+  {
+    "question": "Macro are:",
+    "options": ["Small add-on programs that are installed afterwards if you need them", "Programming language that you can use to customize MS-word.", "Large tools in word such as mail merge", "Small programs created in MS-word to automate repetitive tasks by using VBA"],
+    "answer": "Small programs created in MS-word to automate repetitive tasks by using VBA"
+  },
+  {
+    "question": "A template Store:",
+    "options": ["Customized word command setting", "Auto text entries", "Graphics, text, style, macros", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "What do you mean by the vertical separation between columns?",
+    "options": ["Gutter", "Margin", "Index", "Orientation"],
+    "answer": "Margin"
+  },
+  {
+    "question": "Leader character is associated with........",
+    "options": ["Bullet and numbering", "Gutter", "Indent", "Tab"],
+    "answer": "Tab"
+  },
+  {
+    "question": "Pager formatting which is used to frequently in future is saved as",
+    "options": ["Master document", "Theme", "Cross-reference", "Template"],
+    "answer": "Template"
+  },
+  {
+    "question": "Shortcut key for manual column break in word",
+    "options": ["Ctrl+Enter", "Shift + Space bar", "Ctrl+Shift+ Enter", "Alt + Enter"],
+    "answer": "Ctrl+Shift+ Enter"
+  },
+  {
+    "question": "Ctrl+Shift+D",
+    "options": ["Double paragraph spacing", "Delete current word", "Dotted underline", "Double underline"],
+    "answer": "Double underline"
+  },
+  {
+    "question": "Which of the following is features of MSWord?",
+    "options": ["Drag and drop", "Text wrap", "Find and replace", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": ".......... Increase the readability of text",
+    "options": ["Save", "Bullet and Numbering", "Thesaurus", "Help"],
+    "answer": "Bullet and Numbering"
+  },
+  {
+    "question": "Which is not a type of indent available MSWord",
+    "options": ["Right Indent", "Left Indent", "Center indent", "Hanging indent"],
+    "answer": "Center indent"
+  },
+  {
+    "question": "Page number is inserted as................",
+    "options": ["Footnote", "Endnote", "Footer", "None of the above"],
+    "answer": "Footer"
+  },
+  {
+    "question": "Which of the following is the page layout",
+    "options": ["Shading", "Portrait", "Template", "Window"],
+    "answer": "Portrait"
+  },
+  {
+    "question": "Shortcut key combination for displaying print dialog box is...........",
+    "options": ["Ctrl+P", "Ctrl+T", "Ctrl+A", "Ctrl+N"],
+    "answer": "Ctrl+P"
+  },
+  {
+    "question": "The insertion point in a table can be moved by using:",
+    "options": ["Arrows keys", "Tab key", "Shift + tab key", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "Which bar is usually located below the title bar that provides the categorized options?",
+    "options": ["Scroll bar", "Menu bar", "Toolbar", "Status bar"],
+    "answer": "Menu bar"
+  },
+  {
+    "question": "Mail merge is concern with",
+    "options": ["To split main document", "Combining main document with data file.", "Sending a typed letter to share holder of company", "None of the above"],
+    "answer": "Combining main document with data file."
+  },
+  {
+    "question": "The thesaurus tools:",
+    "options": ["Correct to initial capitalized in a word", "Find repetitive word in the document", "Adds new words to custom dictionary", "None of the above"],
+    "answer": "None of the above"
+  },
+  {
+    "question": "Which of the following do you use to change margins?",
+    "options": ["Paragraph dialog box", "Formatting toolbar", "Page setup dialog box", "Standard toolbar"],
+    "answer": "Page setup dialog box"
+  },
+  {
+    "question": "In word processing, the task of changing the appearance of a document is",
+    "options": ["Inserting", "Formatting", "Editing", "Proofing"],
+    "answer": "Formatting"
+  },
+  {
+    "question": "In MSWord, you can insert the hyperlink:",
+    "options": ["Pressing Ctrl+Shift+K or by choosing hyperlink from format menu", "Pressing Ctrl+K or by choosing hyperlink from insert menu", "Pressing Ctrl+Shift+K or choosing hyperlink from insert menu", "Pressing Ctrl + K or choosing hyperlink from format menu"],
+    "answer": "Pressing Ctrl+K or by choosing hyperlink from insert menu"
+  },
+  {
+    "question": "You can break column by :",
+    "options": ["Pressing Alt + Enter", "Pressing Ctrl+Shift+Enter", "Pressing Ctrl+Enter", "Pressing Shift + Enter"],
+    "answer": "Pressing Ctrl+Shift+Enter"
+  },
+  {
+    "question": "In MSWord, you can convert the document file format by applying the command:",
+    "options": ["Convert", "Save", "Permission", "Save As"],
+    "answer": "Save As"
+  },
+  {
+    "question": "Which page orientation you will select if you wish to print in wide format",
+    "options": ["Vertical format", "Landscape", "Portrait", "Horizontal"],
+    "answer": "Landscape"
+  },
+  {
+    "question": "Shortcut key combination for closing windows is...........",
+    "options": ["Ctrl+S", "Alt+F4", "Ctrl+V", "F1"],
+    "answer": "Alt+F4"
+  },
+  {
+    "question": "Which of the following is the word processor in ms office?",
+    "options": ["Word star", "Word pad", "MSWord", "Word perfect"],
+    "answer": "MSWord"
+  },
+  {
+    "question": "Which input device cannot be used to work in MSOffice?",
+    "options": ["Scanner", "Light Pen", "Mouse", "Joy Stick"],
+    "answer": "Joy Stick"
+  },
+  {
+    "question": "Which key should be pressed to start a new paragraph in MSWord?",
+    "options": ["Down cursor key", "Enter key", "Shift+Enter", "Ctrl+Enter"],
+    "answer": "Enter key"
+  },
+  {
+    "question": "How many ruler you can see on normal view in MSWord?",
+    "options": ["1", "2", "3", "None of the above"],
+    "answer": "2"
+  },
+  {
+    "question": "A4 size paper is :",
+    "options": ["8.5\" x 11\"", "8.5\" x 11.5\"", "8.27\" x 11.69\"", "8.5\" x 14\""],
+    "answer": "8.27\" x 11.69\""
+  },
+  {
+    "question": "Which of the following shortcut command is used to print active document?",
+    "options": ["Alt + P", "Ctrl+Shift+P", "Ctrl+C", "None of the above"],
+    "answer": "None of the above"
+  },
+  {
+    "question": "Which of the following shortcut command is used to underline words only?",
+    "options": ["Ctrl + W", "Ctrl+Shift+W", "Shift+W", "A and B"],
+    "answer": "Ctrl+Shift+W"
+  },
+  {
+    "question": "Why are headers and footers used in document?",
+    "options": ["To enhance the overall appearance of the document;", "To make large document more readable", "To allow page headers and footers to appear on document when it is printed", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "Which of the following shortcut key is used to display the help document?",
+    "options": ["F1", "F2", "F7", "F9"],
+    "answer": "F1"
+  },
+  {
+    "question": "What is the save as ................... Command used to :",
+    "options": ["Save only", "Save as new file name", "Change properties", "All of the above"],
+    "answer": "Save as new file name"
+  },
+  {
+    "question": "When gutter margin is increased on page setup, the area of the page will be",
+    "options": ["Increased", "Decreased", "Neither increased nor decreased", "The gutter margin cannot be changed"],
+    "answer": "Decreased"
+  },
+  {
+    "question": "Which command is used to change formatted text into normal format",
+    "options": ["Ctrl+Space bar", "Ctrl+Enter", "Alt+Space bar", "Alt + Enter"],
+    "answer": "Ctrl+Space bar"
+  },
+  {
+    "question": "Format copy is done by",
+    "options": ["Format painter", "Copy and paste", "Edit and Copy", "None of the above"],
+    "answer": "Format painter"
+  },
+  {
+    "question": "Which of the following can't do in standard toolbar?",
+    "options": ["Formatting", "Editing", "Wizard", "File management."],
+    "answer": "Wizard"
+  },
+  {
+    "question": "Which key is making All Caps of your selected contents?",
+    "options": ["Ctrl+Alt+A", "Ctrl+A", "Ctrl+C", "Ctrl+Shift+A"],
+    "answer": "Ctrl+Shift+A"
+  },
+  {
+    "question": "In which shortcut is used to create the hyperlink?",
+    "options": ["Ctrl+H", "Ctrl+K", "Shift+K", "Ctrl+Shift+H"],
+    "answer": "Ctrl+K"
+  },
+  {
+    "question": "Word wrap feature.........",
+    "options": ["Set text inside the fixed margin", "Mark the paragraph justified", "Mark the paragraph Center", "None of the above"],
+    "answer": "Set text inside the fixed margin"
+  },
+  {
+    "question": "Which is not a valid layout of MSWord?",
+    "options": ["Web layout", "Normal layout", "Form layout", "Print layout"],
+    "answer": "Form layout"
+  },
+  {
+    "question": "OLE in Ms Word.....",
+    "options": ["To delete link", "To open link", "Embed excel sheet cell", "None"],
+    "answer": "Embed excel sheet cell"
+  },
+  {
+    "question": "Function of macro...........",
+    "options": ["Automate different task", "Minimize time for editing and formatting", "Combine multiple commands", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "What is the gutter margin when preparing the document in word processing?",
+    "options": ["Margin that one leave in each page for good formatting", "Margin that you leave in left/right", "Margin that you leave for document binding propose", "None of the above"],
+    "answer": "Margin that you leave for document binding propose"
+  },
+  {
+    "question": "Which of the following is the way in MSWord to move a block of text from one location to another?",
+    "options": ["Select the block of text, copy it, paste it at required location and delete the original text", "Select the block of text, cut it and paste it at desire location.", "Select the block of text, press shift + Delete, go to the desire location and press shift + Enter", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "What is true with respect to mirror margins in word",
+    "options": ["Inside and outside margin of each page are equal", "Left and Right margins of each page are equal", "The inside margins are same width and the outside margins are the same width for each page.", "None of the above"],
+    "answer": "Left and Right margins of each page are equal"
+  },
+  {
+    "question": "What type of software is used for creating letters papers and other documents?",
+    "options": ["Database", "Word Processor", "Spreadsheet", "Operating Program"],
+    "answer": "Word Processor"
+  },
+  {
+    "question": "What does the Ctrl + I shortcut key accomplish in of Microsoft (Ms)-Word?",
+    "options": ["It converts selected text into the next larger size of the same font", "It adds a line break to the document", "It makes the selected text bold", "It applies Italic formatting the selected text."],
+    "answer": "It applies Italic formatting the selected text."
+  },
+  {
+    "question": "What is the file extension MSWord document?",
+    "options": ["Dot", "Doc", "Docx", "Both B & C"],
+    "answer": "Both B & C"
+  },
+  {
+    "question": "What is the keyboard shortcut for double underline?",
+    "options": ["CTRL+SHIFT+D", "CTRL+SHIFT+U", "ALT+SHIFT+D", "CTRL+ALT+U"],
+    "answer": "CTRL+SHIFT+D"
+  },
+  {
+    "question": "Which of the following are examples of Word Processing Software?",
+    "options": ["Open Office", "Word Star", "Microsoft Word", "All of these"],
+    "answer": "All of these"
+  },
+  {
+    "question": "Which of the following displays the name of the document?",
+    "options": ["Title bar", "Menu bar", "Standard toolbar", "None of these"],
+    "answer": "Title bar"
+  },
+  {
+    "question": "The blinking vertical bar which indicates the next characters typed or deleted is known as",
+    "options": ["End Mark", "Cursor", "Active text", "Insertion point"],
+    "answer": "Cursor"
+  },
+  {
+    "question": "What is performed by the keyboard shortcut Ctrl+S?",
+    "options": ["SAVE", "SAVE AS", "SEND E-MAIL", "SEND FAX"],
+    "answer": "SAVE"
+  },
+  {
+    "question": "Which menu option contains the functions NEW, OPEN, CLOSE, SAVE, SAVE AS, PRINT IN MSWORD 2007?",
+    "options": ["FILE MENU", "EDIT MENU", "INSERT MENU", "VIEW MENU"],
+    "answer": "FILE MENU"
+  },
+  {
+    "question": "Which menu option contains the functions CUT, COPY, PASTE, PASTE SPECIAL, FIND, REPLACE in MSWord 2007?",
+    "options": ["HOME MENU", "EDIT MENU", "INSERT MENU", "VIEW MENU"],
+    "answer": "HOME MENU"
+  },
+  {
+    "question": "Which menu option contains the functions to activate/deactivate Toolbars, to add/remove Header, Footer in MSWord 2007?",
+    "options": ["HOME MENU", "EDIT MENU", "INSERT MENU", "VIEW MENU"],
+    "answer": "INSERT MENU"
+  },
+  {
+    "question": "Which menu option contains the functions to insert a picture, date, time?",
+    "options": ["FILE MENU", "EDIT MENU", "INSERT MENU", "VIEW MENU"],
+    "answer": "INSERT MENU"
+  },
+  {
+    "question": "Which File Menu Option is used to close the MS-word file without quitting the MS-word application?",
+    "options": ["Quit", "Exit", "Close", "End"],
+    "answer": "Close"
+  },
+  {
+    "question": "Which printer dialogue option is selected to print a portion of the document which is selected?",
+    "options": ["All", "Current Page", "Selection", "Pages"],
+    "answer": "Selection"
+  },
+  {
+    "question": "What action is performed by the keyboard shortcut Ctrl+Z?",
+    "options": ["Undo", "Redo", "Erase", "None of these"],
+    "answer": "Undo"
+  },
+  {
+    "question": "The keyboard shortcut Ctrl+C and Ctrl+V performs the operation ____ & ____.",
+    "options": ["Cut Paste", "Copy Paste", "Select Delete", "Select Print"],
+    "answer": "Copy Paste"
+  },
+  {
+    "question": "Which of the following is/are valid text alignment(s)?",
+    "options": ["Left", "Right", "Justify", "All of these"],
+    "answer": "All of these"
+  },
+  {
+    "question": "'THIS' TEXT IS WRITTEN IN ____ CASE",
+    "options": ["Sentence", "Toggle", "Title", "Upper"],
+    "answer": "Toggle"
+  },
+  {
+    "question": "This text is written in ____ case",
+    "options": ["Sentence", "Toggle", "Title", "Upper"],
+    "answer": "Sentence"
+  },
+  {
+    "question": "What process should be used to recall a document saved previously?",
+    "options": ["Copy", "Save", "Open", "Enter"],
+    "answer": "Open"
+  },
+  {
+    "question": "What print command should be selected to print first 5 pages of document?",
+    "options": ["Print preview", "Page setup", "Print all", "From 1 To 5"],
+    "answer": "From 1 To 5"
+  },
+  {
+    "question": "Which view in MSWord can't display graphics?",
+    "options": ["Normal View", "Page Layout View", "Print Preview", "None of these"],
+    "answer": "Normal View"
+  },
+  {
+    "question": "Which menu is needed to edit header or footer of a document?",
+    "options": ["Insert", "Edit", "View", "Tools"],
+    "answer": "Insert"
+  },
+  {
+    "question": "Which feature in MSWord helps document to be dispatched same letter content to multiple addresses?",
+    "options": ["E-mail", "Mail Merge", "Mail to", "Common Mail"],
+    "answer": "Mail Merge"
+  },
+  {
+    "question": "Why is Format Painter used?",
+    "options": ["To insert an image from paint", "To change the formatting of an image", "To copy formatting from one page and apply it to another", "None of these"],
+    "answer": "To copy formatting from one page and apply it to another"
+  },
+  {
+    "question": "What is the keyboard shortcut for subscript?",
+    "options": ["CTRL+=", "CTRL+SHIFT+=", "CTRL+SHIFT+", "CTRL+SHIFT++"],
+    "answer": "CTRL+="
+  },
+  {
+    "question": "What is the keyboard shortcut for superscript?",
+    "options": ["CTRL+=", "CTRL+SHIFT+", "CTRL+SHIFT", "CTRL+SHIFT++"],
+    "answer": "CTRL+SHIFT++"
+  },
+  {
+    "question": "What is the keyboard shortcut for FIND?",
+    "options": ["CTRL+F", "ALT+F", "SHIFT+F", "CTRL+SHIFT+F"],
+    "answer": "CTRL+F"
+  },
+  {
+    "question": "What is the keyboard shortcut for REPLACE?",
+    "options": ["CTRL+R", "ALT+R", "CTRL+H", "ALT+H"],
+    "answer": "CTRL+H"
+  },
+  {
+    "question": "What action is performed by the keyboard shortcut CTRL+K?",
+    "options": ["Insert image", "Insert audio", "Insert video", "Insert hyperlink"],
+    "answer": "Insert hyperlink"
+  },
+  {
+    "question": "Which of the following methods is valid to enforce password protection in a MSWord file?",
+    "options": ["Save As > Tools > Save Options", "Save As > Tools > General Options", "Save As > Tools > Password Options", "Web Options"],
+    "answer": "Save As > Tools > General Options"
+  },
+  {
+    "question": "Which are valid password options applicable in MSWord file?",
+    "options": ["To open", "To modify", "Both A & B", "None of these"],
+    "answer": "Both A & B"
+  },
+  {
+    "question": "When an MSWord document is password protected in only the option 'Password to modify', which of the following statement is TRUE?",
+    "options": ["It cannot be done because it should have both the options, 'Password to Open' and 'Password to Modify'", "The document requires password to open in 'read only' mode", "The document doesn't require password to open in 'read only' mode", "None of these"],
+    "answer": "The document doesn't require password to open in 'read only' mode"
+  },
+  {
+    "question": "Landscape and Portrait are related to page _______",
+    "options": ["Margin", "style", "Orientation", "formatting"],
+    "answer": "Orientation"
+  },
+  {
+    "question": "What is/are the option(s) selected for the following text? ~~Ram is a good boy.~~",
+    "options": ["Strikethrough", "Underline", "Both A & B", "Strikethrough & Italics"],
+    "answer": "Strikethrough & Italics"
+  },
+  {
+    "question": "Which is the document working view?",
+    "options": ["Print layout", "Normal", "Outline", "All of the above"],
+    "answer": "Print layout"
+  },
+  {
+    "question": "The process of changing the exiting content with new content is called",
+    "options": ["Editing", "Formatting", "Decorating", "Designing"],
+    "answer": "Editing"
+  },
+  {
+    "question": "Which one of the following is used for print preview?",
+    "options": ["F2", "Ctrl+F2", "F12", "Ctrl+12"],
+    "answer": "Ctrl+F2"
+  },
+    {
+    "question": "Maximum number of news paper columns supported by MSWord is...............",
+    "options": ["40", "45", "63", "80"],
+    "answer": "45"
+  },
+  {
+    "question": "The shortcut key to move at the beginning of document is ....",
+    "options": ["Ctrl+G", "Ctrl+End", "Ctrl+Q", "Ctrl+Home"],
+    "answer": "Ctrl+Home"
+  },
+  {
+    "question": "MS WORD 2007 or Latest version, the shortcut key to open office clipboard is...........",
+    "options": ["Alt + C", "Ctrl + C,C", "Alt+C,C", "None of the above"],
+    "answer": "Ctrl + C,C"
+  },
+  {
+    "question": "The drop cap is available in",
+    "options": ["Tools -> Drop cap", "Insert -> Drop cap", "Format -> Drop cap", "View -> Drop cap"],
+    "answer": "Format -> Drop cap"
+  },
+  {
+    "question": "The maximum font size of font that is used in MSWord is.....",
+    "options": ["72 pt.", "1638 pt.", "600 pt.", "All"],
+    "answer": "1638 pt."
+  },
+  {
+    "question": "The shortcut key to create auto text entry is .....",
+    "options": ["Ctrl+F3", "Alt + F3", "Shift + F3", "F3"],
+    "answer": "Alt + F3"
+  },
+  {
+    "question": "The bold is the ...............",
+    "options": ["Text style", "Font effect", "Font style", "All"],
+    "answer": "Font style"
+  },
+  {
+    "question": "Which shortcut key allows you to move from one pane to another?",
+    "options": ["F7", "F6", "F11", "F12"],
+    "answer": "F6"
+  }
+]
